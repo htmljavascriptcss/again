@@ -1,0 +1,359 @@
+/* ========== STYLE for ЛЕС РАЗУМА ========== */
+/* Цвета: голубой -> зелёный градиент | спокойная типографика */
+
+:root{
+  --bg1: #9ad8ff;
+  --bg2: #9fe7c9;
+  --card: #ffffff;
+  --muted: #6b6b6b;
+  --accent: #2b9f7a;
+  --container: 1100px;
+  --max-width: 1200px;
+  --radius: 14px;
+  --gap: 28px;
+  --shadow: 0 10px 30px rgba(32,32,32,0.08);
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+/* Base */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  font-family:var(--font-sans);
+  margin:0;
+  color:#222;
+  background:linear-gradient(180deg, #f7fbff 0%, #fbfff8 100%);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.55;
+}
+
+/* HERO */
+.hero{
+  min-height:66vh;
+  background:
+    linear-gradient(180deg, rgba(10,40,60,0.25), rgba(10,40,60,0.12)),
+    url("https://kyiv.gallery/images/pictures/2024/05/medium/fnjEKa37d2.jpg") center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  color:white;
+}
+.hero__overlay{width:100%; padding:56px 20px; background:linear-gradient(180deg, rgba(0,0,0,0.15), rgba(0,0,0,0.08));}
+.hero__content{
+  max-width:var(--container);
+  margin:0 auto;
+  text-align:center;
+  padding:40px 20px;
+}
+.site-title{
+  font-size:48px;
+  margin:0 0 10px;
+  letter-spacing:0.6px;
+  text-transform:uppercase;
+  font-weight:800;
+  text-shadow:0 6px 30px rgba(0,0,0,0.25);
+}
+.site-subtitle{
+  max-width:820px; margin:0 auto 20px; font-size:18px; color:rgba(255,255,255,0.95)
+}
+.hero__nav a{
+  display:inline-block;
+  margin:6px 10px;
+  padding:10px 18px;
+  background:rgba(255,255,255,0.12);
+  color:#fff; text-decoration:none;
+  border-radius:999px;
+  font-weight:600;
+  transition:all .25s;
+  backdrop-filter: blur(3px);
+}
+.hero__nav a:hover{transform:translateY(-4px); background:rgba(255,255,255,0.18)}
+
+/* Page container */
+.container{max-width:var(--container); margin:40px auto; padding:0 20px;}
+.section{padding:40px 0}
+.section.pale{background:linear-gradient(180deg, rgba(250,255,250,0.9), rgba(255,255,255,0.95));}
+
+/* Titles */
+.section__title{font-size:28px; margin:0 0 12px; color:#123; font-weight:700}
+.lead{color:var(--muted); font-size:16px; margin-bottom:18px}
+
+/* Cards for authors */
+.cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:var(--gap)}
+.card{
+  background:var(--card);
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  display:flex;
+  flex-direction:column;
+  transition:transform .25s, box-shadow .25s;
+}
+.card:hover{transform:translateY(-8px); box-shadow:0 18px 40px rgba(32,32,32,0.12)}
+.card__media img{width:100%; height:230px; object-fit:cover; display:block}
+.card__body{padding:18px}
+.card__body h3{margin:0 0 8px}
+.card__body .muted{color:var(--muted); margin-bottom:12px}
+.card__body ul{margin:8px 0 0; padding-left:18px; color:#444}
+
+/* Work blocks */
+.work{margin:28px 0; padding:20px; border-radius:12px; background:#fff; box-shadow:var(--shadow)}
+.work__title{margin:0 0 8px; font-size:22px}
+.work__intro{color:var(--muted); margin-bottom:14px}
+.two-col{display:grid; grid-template-columns:1fr 1fr; gap:20px}
+@media (max-width:900px){ .two-col{grid-template-columns:1fr} }
+
+/* long text style */
+.full-text-title{margin-top:18px; font-size:16px; color:#333}
+.long-text{white-space:pre-wrap; color:#333}
+
+/* gallery */
+.gallery{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; margin-top:14px}
+.gallery figure{background:#fff; padding:8px; border-radius:12px; box-shadow:var(--shadow)}
+.gallery img{border-radius:10px; display:block; width:100%; height:220px; object-fit:cover}
+.gallery figcaption{font-size:13px; color:var(--muted); padding-top:8px}
+
+/* shorts grid */
+.shorts-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin-top:14px}
+.short{background:#fff; padding:18px; border-radius:12px; box-shadow:var(--shadow)}
+.short h4{margin:0 0 8px}
+
+/* Conclusion */
+.lead{font-size:16px}
+
+/* Misc */
+ul{margin:0 0 8px 18px}
+p{margin:0 0 12px}
+a{color:var(--accent)}
+
+/* responsive tweaks */
+@media (max-width:520px){
+  .site-title{font-size:34px}
+  .hero__nav a{padding:8px 12px; margin:6px 6px}
+  .card__media img{height:180px}
+}
+
+/* remove default footer spacing if any */
+footer{display:none}
+
+
+.quests {
+  background: linear-gradient(135deg, #c6f6d5, #b2f5ea);
+  padding: 80px 20px;
+  color: #05332d;
+  border-top: 4px solid #319795;
+}
+
+.quests .container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.quests h2 {
+  text-align: center;
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: #064e3b;
+}
+
+.quests .intro {
+  text-align: center;
+  font-size: 1.2em;
+  margin-bottom: 40px;
+}
+
+.quiz-section {
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 16px;
+  padding: 20px 30px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+  transition: transform 0.3s ease;
+}
+
+.quiz-section:hover {
+  transform: translateY(-5px);
+}
+
+.quiz-section h3 {
+  color: #0f766e;
+  margin-bottom: 15px;
+  font-size: 1.6em;
+}
+
+.quiz-section ol {
+  padding-left: 20px;
+}
+
+.quiz-section li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+/* Для анимаций */
+.hidden {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.7s ease-out;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+body {
+  background: linear-gradient(135deg, #f3f6ff, #e8ecff);
+  background-size: 200% 200%;
+  transition: background-position 0.2s ease;
+}
+
+body.loaded {
+  opacity: 1;
+  transition: opacity 1s ease;
+}
+
+
+/* Красивые эффекты и анимации */
+
+/* Для плавных появлений */
+.hidden {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Эффект свечения на кнопках */
+.hover-glow {
+  box-shadow: 0 0 15px rgba(70, 130, 255, 0.6);
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+/* Эффект печати */
+.typing {
+  display: inline-block;
+  border-right: 3px solid rgba(0,0,0,0.75);
+  white-space: nowrap;
+  overflow: hidden;
+  animation: blinkCursor 0.7s infinite;
+}
+
+@keyframes blinkCursor {
+  50% { border-color: transparent; }
+}
+
+/* Общий стиль страницы */
+body {
+  background: linear-gradient(120deg, #e0ebff, #f3f7ff, #eaf0ff);
+  background-size: 200% 200%;
+  transition: background-position 0.5s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Плавность при загрузке */
+body.loaded {
+  opacity: 1;
+  transition: opacity 1.5s ease;
+}
+
+/* Анимация ссылок */
+a {
+  color: #0048ff;
+  text-decoration: none;
+  position: relative;
+  transition: color 0.3s;
+}
+a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -3px;
+  left: 0;
+  background-color: #0048ff;
+  transition: width 0.3s;
+}
+a:hover {
+  color: #002a99;
+}
+a:hover::after {
+  width: 100%;
+}
+
+
+/* 💎 Стиль для выделения ключевых слов и заголовков */
+
+/* Основной голубой акцент */
+:root {
+  --accent: #4da8ff;     /* светло-голубой, но яркий */
+  --accent-strong: #007bff; /* немного насыщенней — для заголовков */
+}
+
+/* Заголовки — слегка ярко-голубые */
+ h2, h3, h4 {
+  color: var(--accent-strong);
+  text-shadow: 0 1px 4px rgba(77, 168, 255, 0.3);
+}
+
+/* Ключевые слова в тексте */
+.highlight {
+  color: var(--accent);
+  font-weight: 600;
+  text-shadow: 0 0 6px rgba(77, 168, 255, 0.4);
+}
+
+/* Эффект при наведении */
+.highlight:hover {
+  color: var(--accent-strong);
+  text-shadow: 0 0 10px rgba(0, 123, 255, 0.6);
+  transition: all 0.3s ease;
+}
+
+h1{
+  color: #4da8ff;
+}
+
+
+/* 🌊 Волны при клике на кнопки */
+button {
+  position: relative;
+  overflow: hidden;
+  background-color: #4da8ff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button .ripple {
+  position: absolute;
+  background: rgba(255,255,255,0.6);
+  border-radius: 50%;
+  transform: scale(0);
+  animation: ripple 0.6s linear;
+}
+@keyframes ripple {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+.end{
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  font-size: 50px;
+  color: #888;
+  margin-top: 40px;
+  font-style: italic;
+  padding-right: 20px;
+
+}
